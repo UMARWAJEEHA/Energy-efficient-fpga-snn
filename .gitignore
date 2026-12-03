@@ -1,0 +1,6 @@
+sim_build/
+__pycache__/
+*.pyc
+results.xml
+.pytest_cache/
+*.None
