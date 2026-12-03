@@ -144,3 +144,7 @@ Research interests: Neuromorphic Computing, AI Hardware, FPGA Architectures, Ene
 My research question, how much arithmetic precision edge AI hardware really needs, builds on work showing that energy at the edge depends on **how much data is processed and at what precision**.
 
 - **Analog-to-feature extraction at the sensor.** Lee et al. (IEEE TCASAI, 2025) present AIDEAL, an in-sensor platform that extracts task-relevant features from analog signals with analog compute-in-memory, so less data has to be digitized and transmitted. Their energy-aware quantization (HEQA) treats precision as an energy decision. My work studies the same trade-off in the digital stage that follows: how far fixed-point precision can be reduced on FPGA hardware before accuracy drops. [Paper notes](papers/Lee2025_AIDEAL_analog-to-feature.md)
+
+
+[Paper notes](https://github.com/UMARWAJEEHA/Neuromorphic-notes/blob/main/papers/Lee2025_AIDEAL_analog-to-feature.md)
+Commit, then click the link to make sure it opens the note.
