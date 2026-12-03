@@ -63,6 +63,12 @@ Resource / Latency / Accuracy / Energy Analysis
 
 ## 🏗️ Research Architecture
 
+## 📓 Latest Results (Google Colab)
+
+My most recent experiment runs in a Google Colab notebook, which you can open and run in the browser:
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Xx3oAqmrKCSxx3b0bEtgpO0kD45sqJa8)
+
 The proposed research architecture follows the pipeline below:
 
 ```mermaid
@@ -146,4 +152,6 @@ My research question, how much arithmetic precision edge AI hardware really need
 - **Analog-to-feature extraction at the sensor.** Lee et al. (IEEE TCASAI, 2025) present AIDEAL, an in-sensor platform that extracts task-relevant features from analog signals with analog compute-in-memory, so less data has to be digitized and transmitted. Their energy-aware quantization (HEQA) treats precision as an energy decision. My work studies the same trade-off in the digital stage that follows: how far fixed-point precision can be reduced on FPGA hardware before accuracy drops.
 
 [Paper notes](https://github.com/UMARWAJEEHA/Neuromorphic-notes/blob/main/papers/Lee2025_AIDEAL_analog-to-feature.md)
-Commit, then click the link to make sure it opens the note.
+## 📓 Latest Results (Google Colab)
+
+My most recent experiment runs in a Google Colab notebook, which you can open and run in the browser:
