@@ -1,0 +1,6 @@
+# Extra packages for SNN training (Option B, SHD experiments).
+# Kept separate from requirements.txt so the CI hardware tests stay light.
+torch
+snntorch>=0.9
+tonic>=1.4
+numpy
